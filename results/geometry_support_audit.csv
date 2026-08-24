@@ -1,0 +1,4 @@
+scale,aspect,source_H,source_W,out_of_bounds_fraction
+16,0.75,18,14,0.0
+32,0.75,36,28,0.0
+64,0.75,74,56,0.0

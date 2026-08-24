@@ -1,0 +1,18 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.35-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "librosa": "0.11.0",
+  "seed": 20260821,
+  "selected_aspect": 0.75,
+  "selected_map_mode": "evidence",
+  "aspect_support_definition": "H=even_round(s/sqrt(a)), W=even_round(s*sqrt(a)); time=columns",
+  "largest_support_H_W": [
+    74,
+    56
+  ],
+  "largest_temporal_half_support_sec": 0.224
+}

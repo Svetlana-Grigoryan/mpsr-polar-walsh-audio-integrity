@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and archived software release."
+title: "Multiscale Geometry-Normalized Polar-Walsh Structural Residuals for Reference-Assisted Audio Integrity: Reproducibility Code"
+type: software
+authors:
+  - family-names: "Episkoposian"
+    given-names: "Sergo A."
+  - family-names: "Grigoryan"
+    given-names: "Svetlana A."
+version: 1.0.0
+date-released: 2026-08-24
+license: MIT
+repository-code: "TO_BE_ADDED_AFTER_GITHUB_CREATION"
+identifiers:
+  - type: doi
+    value: "TO_BE_ADDED_AFTER_ZENODO_PUBLICATION"

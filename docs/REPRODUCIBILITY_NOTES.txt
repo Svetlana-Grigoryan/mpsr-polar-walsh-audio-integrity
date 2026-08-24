@@ -1,0 +1,24 @@
+IJET MPSR reproducibility package
+
+Paper experiment
+----------------
+IJET_MPSR_PAPER_REPRODUCTION.py is the standalone source for the frozen synthetic experiment.
+IJET_MPSR_PAPER_REPRODUCTION.ipynb is an executed notebook wrapper around that exact script.
+The script uses the prespecified development aspect grid {0.50, 0.75, 1.00, 1.50, 2.00}; the development-only winner is 0.75.
+It then fits all robust preprocessing and covariance quantities on the two calibration files and evaluates the four independent held-out files.
+
+Corrected geometry
+------------------
+For nominal scale s and aspect a, the source support is H=even_round(s/sqrt(a)), W=even_round(s*sqrt(a)), with time in columns. The polar disk is sampled inside this rectangle. For a=0.75, the three supports are 18x14, 36x28, and 74x56, with zero out-of-support polar samples.
+
+Diagonal covariance comparator
+------------------------------
+The diagonal comparator uses the same robust center/scale and calibrated mean as the primary MPSR detector, and the diagonal of the same Ledoit-Wolf covariance. It therefore differs from the full Mahalanobis detector only through off-diagonal covariance.
+
+Statistical scope
+-----------------
+The independent test unit is the source file (n=4). Patch-level and map-level observations are not treated as independent replicates. The one-sided exact sign-test value for four positive file-level paired differences is 0.0625, so no 5% distribution-free significance claim is made. Calibration thresholds are operational 0.99 null quantiles from two calibration files and are not population false-alarm guarantees.
+
+Real-audio protocol
+-------------------
+IJET_MPSR_REAL_AUDIO_VALIDATION_PROTOCOL.ipynb is prospective. No real-audio corpus is bundled, and that notebook is not evidence for the paper's synthetic results.

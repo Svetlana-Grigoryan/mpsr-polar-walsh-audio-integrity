@@ -1,0 +1,8 @@
+{
+  "n_features": 22,
+  "min_final_scale": 0.03585353225328336,
+  "median_final_scale": 8.759126999844053,
+  "max_cal_mahal": 20.095858276666558,
+  "max_cal_diagcov": 8.769395305555278,
+  "diag_comparator": "same calibrated mean and diagonal of the same Ledoit-Wolf covariance"
+}
