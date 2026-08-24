@@ -57,7 +57,11 @@ The bundled experiment uses synthetic audio and is designed to validate the mech
 
 ## Citation
 
-If you use this code, please cite the associated manuscript and the archived software release. The Zenodo DOI will be added to this README and `CITATION.cff` after the first archive is published.
+If you use this code, please cite the associated manuscript and the archived software release.
+
+**Archived software release (v1.0.0):** [Zenodo DOI 10.5281/zenodo.22085153](https://doi.org/10.5281/zenodo.22085153)
+
+**Development repository:** https://github.com/Svetlana-Grigoryan/mpsr-polar-walsh-audio-integrity
 
 ## License
 

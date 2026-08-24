@@ -10,7 +10,8 @@ authors:
 version: 1.0.0
 date-released: 2026-08-24
 license: MIT
-repository-code: "TO_BE_ADDED_AFTER_GITHUB_CREATION"
+repository-code: "https://github.com/Svetlana-Grigoryan/mpsr-polar-walsh-audio-integrity"
+doi: "10.5281/zenodo.22085153"
 identifiers:
   - type: doi
-    value: "TO_BE_ADDED_AFTER_ZENODO_PUBLICATION"
+    value: "10.5281/zenodo.22085153"
